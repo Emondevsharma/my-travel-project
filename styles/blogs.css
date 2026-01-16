@@ -1,0 +1,13 @@
+nav li{
+    list-style: none;
+    display: inline;
+}
+nav li a{
+    text-decoration: none;
+    
+}
+footer{
+    text-alian:left;
+    font-size: small;
+    color:lightpink;
+}
